@@ -1,0 +1,6 @@
+{
+  "name": "The $10K Checklist & UI/UX Pro Max Guide",
+  "description": "LexiMind Engine (AI) - Dual B2C Client Portal (AI screening, contract drafting with 30% previews) & B2B Lawyer SaaS Workspace (AI litigation copilot, lead pool management).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
